@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar"><div class="container nav-flex"><div class="logo">FALLEN <span>FITNESS</span></div><ul class="menu"><li><a href="index.html">Home</a></li><li><a href="sobre.html">Sobre</a></li><li><a href="loja.html">Loja</a></li><li><a href="galeria.html">Galeria</a></li><li><a href="precos.html">Planos</a></li><li><a href="professores.html">Equipe</a></li><li><a href="horarios.html">Horários</a></li><li><a href="regras.html">Regras</a></li><li><a href="imc.html">IMC</a></li><li><a href="nutricao.html">Nutrição</a></li><li><a href="faq.html">FAQ</a></li><li><a href="login.html" class="active">Login</a></li><li><a href="contato.html" style="color:#00FFFF">Aluno</a></li></ul></div></nav>
+
+    <div class="container section">
+        <div class="login-box">
+            <h1 class="title" style="text-align:center; border:none;">ÁREA RESTRITA</h1>
+            <form onsubmit="fazerLogin(event)">
+                <label>E-mail</label><input type="email" id="login-email" placeholder="aluno@fallen.com">
+                <label>Senha</label><input type="password" id="login-pass">
+                <button class="btn-cyan" style="width:100%">ENTRAR</button>
+            </form>
+        </div>
+        <a href="index.html" class="btn-back">Voltar</a>
+    </div>
+    <footer><p>Fallen Fitness 2025</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>
